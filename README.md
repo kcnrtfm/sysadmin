@@ -12,7 +12,7 @@
 
 <div align="center">
   <p>🌐 <a href="https://kcnrtfm.stream/">https://kcnrtfm.stream/</a></p>
-    <p>▶️ YouTube: <a ref="https://www.youtube.com/@kcnrtfm">https://www.youtube.com/@kcnrtfm</a></p>
+    <p>▶️ YouTube: <a href="https://www.youtube.com/@kcnrtfm">https://www.youtube.com/@kcnrtfm</a></p>
   <p>📸 <a href="https://www.instagram.com/kcnrtfm.stream/">https://www.instagram.com/kcnrtfm.stream/</a></p>
   <p>💼 <a href="https://www.linkedin.com/in/sergio-pernas/">https://www.linkedin.com/in/sergio-pernas/</a></p>
   <p>💻 <a href="https://github.com/kcnrtfm">https://github.com/kcnrtfm</a></p>
