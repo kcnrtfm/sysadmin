@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo-2.svg" alt="KCNRTFM" width="940">
+  <img src="logo.svg" alt="KCNRTFM" width="940">
 </p>
 
 <p align="center">
