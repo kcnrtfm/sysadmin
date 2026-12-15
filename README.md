@@ -11,10 +11,10 @@
 </p>
 
 <div align="center">
-  <a href="https://kcnrtfm.stream/">https://kcnrtfm.stream/</a> | 
-  <a href="https://www.youtube.com/@kcnrtfm">https://www.youtube.com/@kcnrtfm</a> | 
-  <a href="https://www.instagram.com/kcnrtfm.stream/">https://www.instagram.com/kcnrtfm.stream/</a> | 
-  <a href="https://www.linkedin.com/in/sergio-pernas/">https://www.linkedin.com/in/sergio-pernas/</a> | 
+  <a href="https://kcnrtfm.stream/">https://kcnrtfm.stream/</a><br>
+  <a href="https://www.youtube.com/@kcnrtfm">https://www.youtube.com/@kcnrtfm</a><br>
+  <a href="https://www.instagram.com/kcnrtfm.stream/">https://www.instagram.com/kcnrtfm.stream/</a><br>
+  <a href="https://www.linkedin.com/in/sergio-pernas/">https://www.linkedin.com/in/sergio-pernas/</a><br>
   <a href="https://github.com/kcnrtfm">https://github.com/kcnrtfm</a>
   <p>🚀 ¡Compartir es bueno!</p>
 </div>
