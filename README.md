@@ -16,6 +16,6 @@
   <a href="https://www.instagram.com/kcnrtfm.stream/">https://www.instagram.com/kcnrtfm.stream/</a><br>
   <a href="https://www.linkedin.com/in/sergio-pernas/">https://www.linkedin.com/in/sergio-pernas/</a><br>
   <a href="https://github.com/kcnrtfm">https://github.com/kcnrtfm</a>
-  <p>🚀 ¡Compartir es bueno!</p>`
+  <p>¡Compartir es bueno!</p>`
 </div>
 
