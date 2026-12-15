@@ -12,12 +12,8 @@
 
 <div align="center">
   <p>🌐 <a href="https://kcnrtfm.stream/">https://kcnrtfm.stream/</a></p>
-  <p>🔗 <strong>Todos los enlaces de KCNRTFM</strong></p>
-  <p><a href="https://links.kcnrtfm.stream/">https://links.kcnrtfm.stream/</a></p>
-  <p><strong>Mis redes sociales</strong></p>
   <p>📸 Instagram: <a href="https://www.instagram.com/kcnrtfm.stream/">https://www.instagram.com/kcnrtfm.stream/</a></p>
   <p>💼 LinkedIn: <a href="https://www.linkedin.com/in/sergio-pernas/">https://www.linkedin.com/in/sergio-pernas/</a></p>
-  <p><strong>Todos los repositorios</strong></p>
   <p>💻 GitHub: <a href="https://github.com/kcnrtfm">https://github.com/kcnrtfm</a></p>
   <p>🚀 ¡Compartir es bueno!</p>
 </div>
